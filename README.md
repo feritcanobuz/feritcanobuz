@@ -13,7 +13,7 @@
 
 ## Skills & Tools
 
-* **Data & Statistics:** Python, Pandas, NumPy, Scikit-learn, SQL, Power BI, time series forecasting
+* **Data & Statistics:** Python, Pandas, NumPy, Scikit-learn, SQL, PostGIS, Power BI, time series forecasting
 * **LLM & Automation:** OpenAI API, Google Gemini API, prompt design and evaluation, n8n, webhooks, REST APIs
 * **Deep Learning & Computer Vision:** PyTorch, TensorFlow, Keras, YOLO, OpenCV, CLIP, Sentence-Transformers
 * **Edge AI & Optimization:** ONNX, TensorRT, post-training quantization, pruning
@@ -22,6 +22,11 @@
 ---
 
 ## Featured Projects
+
+🔹 **Map Release QA: Pre-release Checks for Map Data**  
+A pipeline that decides whether a new map release is ready to publish. Four OpenStreetMap snapshots of Ankara are loaded into PostGIS as separate releases. 12 SQL quality rules (missing, duplicate, inconsistent and misplaced records) and a record-level diff between releases feed a statistical anomaly check that flags district and category growth far above expectation and traces it back to bulk-entry days. Results go to an auto-generated HTML release note and a five-page Power BI report that drills down from the release decision to single records.  
+*Tech:* PostgreSQL/PostGIS, SQL, Python, GeoPandas, Power BI (DAX), osm2pgsql  
+**Repo:** [map-release-qa](https://github.com/feritcanobuz/map-release-qa)
 
 🔹 **AI Trade Operations Automation**  
 n8n automation that reads wholesale order emails from Gmail, extracts order lines with an LLM and checks every line against customer, product, stock and price data in PostgreSQL. Valid orders are saved with a reply draft, problem orders go to a human with the reason. Built on 1M rows of real wholesale invoice data and evaluated on a labelled set of 38 emails / 123 lines (100% routing and line extraction).  
@@ -39,7 +44,8 @@ Independent product, built full time. An Excel add-in that verifies spreadsheet 
 
 🔹 **Thesis: Object Detection on Thermal Images for Edge Devices**  
 YOLO-based detection on FLIR thermal imagery, optimized for edge deployment with ONNX, TensorRT and post-training quantization.  
-*Tech:* YOLO, PyTorch, ONNX, TensorRT
+*Tech:* YOLO, PyTorch, ONNX, TensorRT  
+**Repo:** [thermal-object-detection-edge](https://github.com/feritcanobuz/thermal-object-detection-edge)
 
 🔹 **SocialScanAI: Hybrid AI for Product Search and Tracking (Hackathon)**  
 Text and image product search over four vector spaces (CLIP, Sentence-Transformers) merged with Reciprocal Rank Fusion, Gemini-based review sentiment for ranking offers across stores, and WhatsApp alerts for price drops and restocks.  
